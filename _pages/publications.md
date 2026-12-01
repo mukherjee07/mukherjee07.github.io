@@ -6,6 +6,8 @@ date: 2026-10-30
 categories: pages
 ---
 ## In Preparation ##
+* Process-Constrained Generative Design Identifies CO<sub>2</sub>/O<sub>2</sub> Selectivity as a Limiting Factor in Flue-Gas Membrane Separation. **K Mukherjee**, Z. Zhang, M. S. Alshammasi, Z. A. Aithan, A. Hayek, and V. Ganesan.
+
 * A Hybrid Machine Learning Approach for Prediction of Multi-component Vapor Mixture Adsorption Equilibria via Thermodynamically Consistent Real Adsorbed Solution Theory. **K Mukherjee**, A. Bakare, D. O. Abranches, A. Dowling, and YJ. Colón.
 
 * Interpolation Is Not Understanding: A Benchmark Revealing the Thermodynamic Limits of Symbolic Regression for Adsorption Extrapolation Compared to Classical Models. S. Kokonda, **K Mukherjee**, and YJ. Colón.
