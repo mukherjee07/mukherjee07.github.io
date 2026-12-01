@@ -8,12 +8,10 @@ categories: pages
 ## In Preparation ##
 * A Hybrid Machine Learning Approach for Prediction of Multi-component Vapor Mixture Adsorption Equilibria via Thermodynamically Consistent Real Adsorbed Solution Theory. **K Mukherjee**, A. Bakare, D. O. Abranches, A. Dowling, and YJ. Colón.
 
-* Thermodynamically-Informed Gaussian Process Hybrid Models for Binary Gas Adsorption. A. W. Dowling, Z. Cheng, **K Mukherjee**, A. Bakare, and YJ. Colón.
-
 * Interpolation Is Not Understanding: A Benchmark Revealing the Thermodynamic Limits of Symbolic Regression for Adsorption Extrapolation Compared to Classical Models. S. Kokonda, **K Mukherjee**, and YJ. Colón.
 
 ## In Peer Review ##
-* Mechanistic Origins of Gas Transport Selectivity in Functionalized 6FDA-CARDO Polyimides. Z. Zhang, **K Mukherjee**, M. S. Alshammasi, H. H. Naji, M. G. Hashim, Z. A. Aithan, J. A. Badra, N. Marioni, J. Liu, and A. M. Hayek.
+* Thermodynamically-Informed Gaussian Process Hybrid Models for Binary Gas Adsorption. A. W. Dowling, Z. Cheng, **K Mukherjee**, A. Bakare, and YJ. Colón.
 
 * Gaussian Process Transfer Active Learning for Data-Efficient Gas Mixtures Adsorption Predictions in Metal Organic Frameworks (MOFs). A. Bakare, E. Osaro, **K Mukherjee**, Z. Cheng, A. Dowling, and YJ. Colón.
 
@@ -23,6 +21,9 @@ categories: pages
 * Exploring data-centric machine learning and hybrid modeling for carbon dioxide stripping in mammalian cell cultures. **K Mukherjee**, C. Sirasitthichoke, R. Wheaton, and I. Shandil.
 
 ## List of Publications ##
+
+* Mechanistic Origins of Gas Transport Selectivity in Functionalized CARDO-Based Polyimides. Z. Zhang, **K Mukherjee**, M. S. Alshammasi, N. Marioni, H. H. Naji, M. G. Hashim, Z. A. Aithan, J. A. Badra, J. Liu, A. Hayek, and V. Ganesan. ***Journal of Membrane Science, Elsevier*** 764, 126470 (2027)
+[[link]](https://doi.org/10.1016/j.memsci.2026.126470)
 
 * Expanding Cluster, Enhancing Adsorption: Investigating the Role of Electrostatic Configurations on Water Vapor Adsorption. **K Mukherjee**, McKayla Zastrow, and YJ Colón. ***Langmuir, ACS*** 41 (27), 17668-17678 (2025)
 [[link]](https://doi.org/10.1021/acs.langmuir.5c01303)
