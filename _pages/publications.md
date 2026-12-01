@@ -6,7 +6,7 @@ date: 2026-10-30
 categories: pages
 ---
 ## In Preparation ##
-* Process-Constrained Generative Design Identifies CO<sub>2</sub>/O<sub>2</sub> Selectivity as a Limiting Factor in Flue-Gas Membrane Separation. **K Mukherjee**, Z. Zhang, M. S. Alshammasi, Z. A. Aithan, A. Hayek, and V. Ganesan.
+* Constrained Reinforcement Learning for Polymeric Membrane Design. **K Mukherjee**, Z. Zhang, M. S. Alshammasi, Z. A. Aithan, A. Hayek, and V. Ganesan.
 
 * A Hybrid Machine Learning Approach for Prediction of Multi-component Vapor Mixture Adsorption Equilibria via Thermodynamically Consistent Real Adsorbed Solution Theory. **K Mukherjee**, A. Bakare, D. O. Abranches, A. Dowling, and YJ. Colón.
 
