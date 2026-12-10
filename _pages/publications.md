@@ -17,14 +17,14 @@ categories: pages
 
 * Thermodynamically-Informed Gaussian Process Hybrid Models for Binary Gas Adsorption. A. W. Dowling, Z. Cheng, **K Mukherjee**, A. Bakare, and YJ. Colón.
 
-* Gaussian Process Transfer Active Learning for Data-Efficient Gas Mixtures Adsorption Predictions in Metal Organic Frameworks (MOFs). A. Bakare, E. Osaro, **K Mukherjee**, Z. Cheng, A. Dowling, and YJ. Colón.
-
 * Gas-Conditioned Message Passing Graph Neural Network for Permeability Prediction in Polymeric Membranes. **K Mukherjee**, Z. Zhang, M. Alshammasi, M. G. Hashim, H. H. Naji, Z. A. Aithan, J. A. Badra, J. Yagoubi, H. B. Tuwailib, A. Hayek, and V. Ganesan.
 [[preprint]](https://doi.org/10.26434/chemrxiv.15010381/v2)
 
 * Exploring data-centric machine learning and hybrid modeling for carbon dioxide stripping in mammalian cell cultures. **K Mukherjee**, C. Sirasitthichoke, R. Wheaton, and I. Shandil.
 
 ## List of Publications ##
+
+* Gaussian Process Transfer Active Learning for Data-Efficient Gas Mixtures Adsorption Predictions in Metal Organic Frameworks (MOFs). A. Bakare, E. Osaro, **K Mukherjee**, Z. Cheng, A. Dowling, and YJ. Colón. ***Accepted***
 
 * Mechanistic Origins of Gas Transport Selectivity in Functionalized CARDO-Based Polyimides. Z. Zhang, **K Mukherjee**, M. S. Alshammasi, N. Marioni, H. H. Naji, M. G. Hashim, Z. A. Aithan, J. A. Badra, J. Liu, A. Hayek, and V. Ganesan. ***Journal of Membrane Science, Elsevier*** 764, 126470 (2027)
 [[link]](https://doi.org/10.1016/j.memsci.2026.126470)
