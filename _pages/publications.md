@@ -13,6 +13,8 @@ categories: pages
 * Interpolation Is Not Understanding: A Benchmark Revealing the Thermodynamic Limits of Symbolic Regression for Adsorption Extrapolation Compared to Classical Models. S. Kokonda, **K Mukherjee**, and YJ. Colón.
 
 ## In Peer Review ##
+* Molecular origins of scission and energy dissipation in polydisperse polymer networks. Z. Zhang, J. Krajniak, Y. Tian, S. Wang, **K Mukherjee**, J. Liu, W. Chen, and V. Ganesan.
+
 * Thermodynamically-Informed Gaussian Process Hybrid Models for Binary Gas Adsorption. A. W. Dowling, Z. Cheng, **K Mukherjee**, A. Bakare, and YJ. Colón.
 
 * Gaussian Process Transfer Active Learning for Data-Efficient Gas Mixtures Adsorption Predictions in Metal Organic Frameworks (MOFs). A. Bakare, E. Osaro, **K Mukherjee**, Z. Cheng, A. Dowling, and YJ. Colón.
