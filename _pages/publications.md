@@ -24,7 +24,8 @@ categories: pages
 
 ## List of Publications ##
 
-* Gaussian Process Transfer Active Learning for Data-Efficient Gas Mixtures Adsorption Predictions in Metal Organic Frameworks (MOFs). A. Bakare, E. Osaro, **K Mukherjee**, Z. Cheng, A. Dowling, and YJ. Colón. ***Accepted***
+* Gaussian Process Transfer Active Learning for Data-Efficient Gas Mixtures Adsorption Predictions in Metal Organic Frameworks (MOFs). A. Bakare, E. Osaro, **K Mukherjee**, Z. Cheng, A. Dowling, and YJ. Colón. ***Digital Discovery, RSC*** (2027)
+[[link]](https://doi.org/10.1039/D6DD00631K)
 
 * Mechanistic Origins of Gas Transport Selectivity in Functionalized CARDO-Based Polyimides. Z. Zhang, **K Mukherjee**, M. S. Alshammasi, N. Marioni, H. H. Naji, M. G. Hashim, Z. A. Aithan, J. A. Badra, J. Liu, A. Hayek, and V. Ganesan. ***Journal of Membrane Science, Elsevier*** 764, 126470 (2027)
 [[link]](https://doi.org/10.1016/j.memsci.2026.126470)
