@@ -29,6 +29,12 @@ My primary research lies in the intersection of computational simulation methods
 {% include figure image_path="/assets/images/water_clusters_ICC.png" alt="Water clusters at saturation inside the AA, AR, AAR, Inner and Outer pores" caption="Water clusters at saturation (4.157 kPa, 300 K) inside the five electrostatic configurations (d = 11.76 Å): AA holds a larger, hexagonal cluster; the others hold pentagonal ones" %}
 
 
+### Gaussian process transfer active learning for gas mixture adsorption in MOFs (collaborated with Ashiat Bakare)
+* A transfer active learning framework, abbreviated as TAL, led by Ashiat Bakare (a graduate student I mentored at Notre Dame), which combines active learning with transfer learning so that what is learnt from pure-gas adsorption carries over to the prediction of mixture adsorption (or of a different gas) in MOFs.
+* TAL is built on Gaussian process regression (stacked single-task regression and co-kriging), and it outperforms ideal adsorbed solution theory (IAST) for all the systems tested, while also avoiding the large early-stage errors (the 'cold start') of standard active learning.
+* The learned correlations between systems also show which pure-gas data are most informative for a given target and adsorption region. For more details, refer to the published paper.
+[[Publication]](https://doi.org/10.1039/D6DD00631K)
+
 ### Active learning for efficient navigation of multi-component gas adsorption landscapes in a MOF
 * Designed a Active learning workflow to predict gas mixture adsorption in MOFs (CO<sub>2</sub>-CH<sub>4</sub>, Xe-Kr, and H<sub>2</sub>S-CO<sub>2</sub>).
 * Developed an accuracy-based protocol as a stoppage criteria for the Active learning on gas mixture
