@@ -17,12 +17,12 @@ categories: pages
 
 * Thermodynamically-Informed Gaussian Process Hybrid Models for Binary Gas Adsorption. A. W. Dowling, Z. Cheng, **K Mukherjee**, A. Bakare, and YJ. Colón.
 
-* Gas-Conditioned Message Passing Graph Neural Network for Permeability Prediction in Polymeric Membranes. **K Mukherjee**, Z. Zhang, M. Alshammasi, M. G. Hashim, H. H. Naji, Z. A. Aithan, J. A. Badra, J. Yagoubi, H. B. Tuwailib, A. Hayek, and V. Ganesan. (revision submitted)
-[[preprint]](https://doi.org/10.26434/chemrxiv.15010381/v2)
-
 * Exploring data-centric machine learning and hybrid modeling for carbon dioxide stripping in mammalian cell cultures. **K Mukherjee**, C. Sirasitthichoke, R. Wheaton, and I. Shandil.
 
 ## List of Publications ##
+
+* Gas-Conditioned Message Passing Graph Neural Network for Permeability Prediction in Polymeric Membranes. **K Mukherjee**, Z. Zhang, M. Alshammasi, M. G. Hashim, H. H. Naji, Z. A. Aithan, J. A. Badra, J. Yagoubi, H. B. Tuwailib, A. Hayek, and V. Ganesan. ***Digital Discovery, RSC*** (Accepted)
+[[preprint]](https://doi.org/10.26434/chemrxiv.15010381/v2)
 
 * Gaussian Process Transfer Active Learning for Data-Efficient Gas Mixtures Adsorption Predictions in Metal Organic Frameworks (MOFs). A. Bakare, E. Osaro, **K Mukherjee**, Z. Cheng, A. Dowling, and YJ. Colón. ***Digital Discovery, RSC*** (2027)
 [[link]](https://doi.org/10.1039/D6DD00631K)
