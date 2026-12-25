@@ -6,13 +6,13 @@ date: 2026-10-30
 categories: pages
 ---
 ## In Preparation ##
-* Constrained Reinforcement Learning for Polymeric Membrane Design. **K Mukherjee**, Z. Zhang, M. S. Alshammasi, Z. A. Aithan, A. Hayek, and V. Ganesan.
-
 * A Hybrid Machine Learning Approach for Prediction of Multi-component Vapor Mixture Adsorption Equilibria via Thermodynamically Consistent Real Adsorbed Solution Theory. **K Mukherjee**, A. Bakare, D. O. Abranches, A. Dowling, and YJ. Colón.
 
 * Interpolation Is Not Understanding: A Benchmark Revealing the Thermodynamic Limits of Symbolic Regression for Adsorption Extrapolation Compared to Classical Models. S. Kokonda, **K Mukherjee**, and YJ. Colón.
 
 ## In Peer Review ##
+* Oxygen specifications guide reinforcement learning-based generative polymer design for membrane carbon capture. **K Mukherjee**, Z. Zhang, M. S. Alshammasi, Z. A. Aithan, A. Hayek, and V. Ganesan.
+
 * Molecular origins of scission and energy dissipation in polydisperse polymer networks. Z. Zhang, J. Krajniak, Y. Tian, S. Wang, **K Mukherjee**, J. Liu, W. Chen, and V. Ganesan.
 
 * Thermodynamically-Informed Gaussian Process Hybrid Models for Binary Gas Adsorption. A. W. Dowling, Z. Cheng, **K Mukherjee**, A. Bakare, and YJ. Colón.
