@@ -6,7 +6,7 @@ date: 2026-10-30
 categories: pages
 ---
 ## In Preparation ##
-* A Hybrid Machine Learning Approach for Prediction of Multi-component Vapor Mixture Adsorption Equilibria via Thermodynamically Consistent Real Adsorbed Solution Theory. **K Mukherjee**, A. Bakare, D. O. Abranches, A. Dowling, and YJ. Colón.
+* Thermodynamic-Model-Based Machine Learning for Multicomponent Gas Adsorption Using Real Adsorbed Solution Theory. **K Mukherjee**, A. Bakare, D. O. Abranches, A. W. Dowling, and YJ. Colón.
 
 * Interpolation Is Not Understanding: A Benchmark Revealing the Thermodynamic Limits of Symbolic Regression for Adsorption Extrapolation Compared to Classical Models. S. Kokonda, **K Mukherjee**, and YJ. Colón.
 
